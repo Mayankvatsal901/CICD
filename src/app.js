@@ -6,7 +6,7 @@ app.use(express.json());
 
 app.get('/', (req, res) => {
   res.json({
-    message: 'Hello from Express CI/CD Demo!',
+    message: 'Hello from Express CI/CD Demo',
     status: 'ok',
   });
 });
